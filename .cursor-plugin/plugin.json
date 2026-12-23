@@ -1,12 +1,13 @@
 {
   "name": "eve-mogul",
   "displayName": "EVE Mogul",
-  "version": "1.0.0",
-  "description": "EVE Mogul market, industry, and character data for Cursor and Grok",
+  "version": "1.2.0",
+  "description": "EVE Mogul market, industry, and character data for your assistant",
   "author": {
     "name": "EVE Mogul"
   },
   "homepage": "https://www.evemogul.com",
+  "repository": "https://github.com/nic-southern/evemogul-plugin",
   "license": "MIT",
   "keywords": ["eve-online", "market", "industry", "trading"],
   "logo": "assets/logo.svg"

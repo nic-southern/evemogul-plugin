@@ -1,0 +1,14 @@
+{
+  "name": "evemogul",
+  "description": "The EVE Mogul plugin",
+  "owner": {
+    "name": "EVE Mogul"
+  },
+  "plugins": [
+    {
+      "name": "eve-mogul",
+      "source": "./",
+      "description": "Ask about your EVE Online trading, orders, stock, net worth and industry."
+    }
+  ]
+}

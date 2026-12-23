@@ -1,47 +1,80 @@
-# EVE Mogul for Cursor and Grok
+# EVE Mogul for Claude, Cursor and Grok
 
-Connect Cursor or Grok to your EVE Mogul account. After you allow access, the
-assistant can check market prices, industry jobs, wallets, and shopping lists.
+Connect your assistant to your EVE Mogul account and ask about your EVE Online
+trading: how the month went, which orders are undercut, what stock is not
+selling, and how your net worth has changed. It can also check market prices,
+estimate build costs, and keep your shopping lists.
 
-## Install
+One set of skills serves every assistant.
 
-1. Install **EVE Mogul** from the Cursor Marketplace (same listing is used in Grok).
+## Install in Claude
+
+On claude.ai, in the desktop app, or in Cowork:
+
+1. Open **Customize**, then **Plugins**, then **Add**, then **Add marketplace**.
+2. Enter `https://github.com/nic-southern/evemogul-plugin` and install
+   **EVE Mogul**.
+3. On the plugin's **Connectors** tab, connect **evemogul**. Sign in to EVE Mogul
+   and choose **Allow access**.
+
+In Claude Code:
+
+```
+/plugin marketplace add nic-southern/evemogul-plugin
+/plugin install eve-mogul@evemogul
+```
+
+Then run `/mcp` and sign in to **evemogul**.
+
+## Install in Cursor or Grok
+
+1. Install **EVE Mogul** from the Cursor Marketplace. Grok uses the same listing.
 2. When asked, sign in to EVE Mogul and choose **Allow access**.
 3. Confirm the connection appears under Installed.
 
-## Test locally in Cursor
+## What you can ask
 
-Grok Bot only installs from the Cursor Marketplace. Cursor Desktop can load this
-folder before you publish:
+- "How did my trading go this month compared with last month?"
+- "Which of my sell orders are undercut, and what should I change them to?"
+- "What stock have I had for over 60 days?"
+- "Profit by station for the last quarter"
+- "What is my best margin item with more than 1B in sales?"
+- "How has my net worth changed since October?"
+- "Is it cheaper to build this than buy it in Jita?"
+
+## Data
+
+The plugin runs nothing on your computer. Your assistant sends the details of
+each question, such as dates and item names, to `www.evemogul.com`, and gets back
+data from the EVE Mogul account you signed in with. That can include characters,
+wallet balances, trades and profit, market orders, contracts, assets, and
+industry jobs. What comes back becomes part of your conversation, under your
+assistant's own privacy terms.
+
+It can change your shopping lists. It can't change anything else on EVE Mogul,
+and it can't do anything in the game. You can disconnect it at any time from your
+EVE Mogul user settings.
+
+## Test locally
+
+Claude Code can load this folder without installing it:
 
 ```bash
-mkdir -p ~/.cursor/plugins/local
-ln -s /absolute/path/to/this-folder ~/.cursor/plugins/local/eve-mogul
+claude plugin validate .
+claude --plugin-dir .
+```
+
+For Cursor Desktop:
+
+```bash
+ln -s "$(pwd)" ~/.cursor/plugins/local/eve-mogul
 ```
 
 Then run **Developer: Reload Window**, open **Customize**, and confirm the
-**EVE Mogul** skills plus the `evemogul` server. Sign in when Cursor asks you
-to allow access.
+**EVE Mogul** skills plus the `evemogul` server. On Teams or Enterprise, an admin
+must enable **Allow Local Plugin Imports**. A marketplace install with the same
+`name` wins over this local copy.
 
-On Teams or Enterprise, an admin must enable **Allow Local Plugin Imports**.
-A marketplace install with the same `name` wins over this local copy.
-
-This `mcp.json` points at production (`https://www.evemogul.com/api/mcp`).
-Authorize only works after that server has the OAuth routes live. To try against
-a local app instead, temporarily set the URL to `http://127.0.0.1:3000/api/mcp`.
-
-## What you can ask
-
-- Jita or hub prices for an item
-- Whether it is cheaper to manufacture
-- Open market orders and industry jobs
-- Wallet and net asset value
-- Shopping list contents
-
-## Privacy
-
-Access is limited to the EVE Mogul account you sign in with. You can disconnect
-the app from your EVE Mogul user settings at any time.
-
-This repository only describes how to connect. Your market and character data
-stay on EVE Mogul.
+`.mcp.json` (Claude) and `mcp.json` (Cursor) both point at production
+(`https://www.evemogul.com/api/mcp`). To try a local app instead, temporarily set
+the URL to `http://127.0.0.1:3000/api/mcp`.
