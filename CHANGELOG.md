@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Links to the EVE Mogul privacy policy and terms.
+
 ## 1.2.0
 
 - Works in Claude as well as Cursor and Grok.

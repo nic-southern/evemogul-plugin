@@ -1,13 +1,14 @@
 {
   "name": "eve-mogul",
   "displayName": "EVE Mogul",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Ask about your EVE Online trading: profit, margins, undercut orders, unsold stock, net worth and industry, using your EVE Mogul account.",
   "author": {
     "name": "EVE Mogul",
     "url": "https://www.evemogul.com"
   },
   "homepage": "https://www.evemogul.com",
+  "privacyPolicyUrl": "https://www.evemogul.com/privacy",
   "repository": "https://github.com/nic-southern/evemogul-plugin",
   "license": "MIT",
   "keywords": ["eve-online", "market", "industry", "trading"]
