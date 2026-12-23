@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0
+
+- Plan industry projects: create and change them, see every job's status, and
+  choose what to build or buy. Needs a Mogul plan with industry access.
+- Match jobs running in the game with a project's queued jobs.
+- Save what a project still needs to buy as a shopping list.
+- See whether each character looks Omega or Alpha.
+
 ## 1.2.1
 
 - Links to the EVE Mogul privacy policy and terms.
