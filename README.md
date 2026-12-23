@@ -3,11 +3,12 @@
 Connect your assistant to your EVE Mogul account and ask about your EVE Online
 trading: how the month went, which orders are undercut, what stock is not
 selling, and how your net worth has changed. It can also check market prices,
-estimate build costs, and keep your shopping lists.
+estimate build costs, plan industry projects, and keep your shopping lists.
 
 One set of skills serves every assistant.
 
-You need an EVE Mogul trial or paid plan.
+You need an EVE Mogul trial or paid plan. The industry planner needs a Mogul
+plan with industry access.
 
 ## Install in Claude
 
@@ -43,6 +44,8 @@ Then run `/mcp` and sign in to **evemogul**.
 - "What is my best margin item with more than 1B in sales?"
 - "How has my net worth changed since October?"
 - "Is it cheaper to build this than buy it in Jita?"
+- "Plan two Revelations and an Apostle, and save what I need to buy as a list"
+- "Match my running jobs with my projects. What can I start now?"
 
 ## Data
 
@@ -53,8 +56,8 @@ wallet balances, trades and profit, market orders, contracts, assets, and
 industry jobs. What comes back becomes part of your conversation, under your
 assistant's own privacy terms.
 
-It can change your shopping lists. It can't change anything else on EVE Mogul,
-and it can't do anything in the game. You can disconnect it at any time from your
+It can change your shopping lists and industry planner projects. It can't change
+anything else on EVE Mogul, and it can't do anything in the game. You can disconnect it at any time from your
 EVE Mogul user settings.
 
 See the [Privacy Policy](https://www.evemogul.com/privacy) and
