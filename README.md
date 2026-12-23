@@ -7,6 +7,8 @@ estimate build costs, and keep your shopping lists.
 
 One set of skills serves every assistant.
 
+You need an EVE Mogul trial or paid plan.
+
 ## Install in Claude
 
 On claude.ai, in the desktop app, or in Cowork:
@@ -54,6 +56,9 @@ assistant's own privacy terms.
 It can change your shopping lists. It can't change anything else on EVE Mogul,
 and it can't do anything in the game. You can disconnect it at any time from your
 EVE Mogul user settings.
+
+See the [Privacy Policy](https://www.evemogul.com/privacy) and
+[Terms of Service](https://www.evemogul.com/terms).
 
 ## Test locally
 
