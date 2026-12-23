@@ -3,6 +3,8 @@
 ## 1.2.1
 
 - Links to the EVE Mogul privacy policy and terms.
+- Needs an EVE Mogul trial or paid plan.
+- Ask who issued, received or accepted a contract, and what was in it.
 
 ## 1.2.0
 

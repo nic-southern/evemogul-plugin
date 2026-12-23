@@ -7,6 +7,8 @@ estimate build costs, and keep your shopping lists.
 
 One set of skills serves every assistant.
 
+You need an EVE Mogul trial or paid plan.
+
 ## Install in Claude
 
 On claude.ai, in the desktop app, or in Cowork:
