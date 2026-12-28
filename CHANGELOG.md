@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0
+
+- See each character's trade skills, order limit, broker fee and sales tax.
+- See one item's orders in any NPC station or public structure, with the best
+  buy and sell price there.
+- Sell orders in structures that aren't open to everyone are left out of
+  regional prices, unless they're yours.
+- New logo.
+
 ## 1.3.0
 
 - Plan industry projects: create and change them, see every job's status, and
