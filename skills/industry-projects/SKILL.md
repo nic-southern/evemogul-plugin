@@ -10,7 +10,7 @@ These tools need a Mogul plan with industry access. Creating and changing need w
 ## Plan something new
 
 1. Resolve unclear item names with `search_industry_products`.
-2. Call `preview_industry_project` first. Quote its cost, profit, time and warnings. A `blocker` warning means the job can't be installed at that structure.
+2. Call `preview_industry_project` first. Quote its cost, profit, time and warnings. A `blocker` warning means the job can't be started at that structure.
 3. If they want it saved, call `create_industry_project`. Quantities are units to end up with, not runs.
 4. Use `list_industry_facilities` for facility IDs. Without one, costs assume an NPC station in Jita.
 
@@ -22,10 +22,10 @@ These tools need a Mogul plan with industry access. Creating and changing need w
 4. Call `get_industry_project`. `collect` jobs are finished and waiting in the game, `ready` jobs can start now, and `waiting` jobs need parts first. Lead with what to collect and what to start.
 5. EVE Mogul can't start or deliver jobs in the game. Only mark jobs by hand with `update_industry_jobs` when the user says so.
 
-To keep projects current without asking, the user can schedule a task that runs these steps for every project that isn't archived. In a scheduled run nobody can answer, so leave unclear matches unlinked and list them.
+The user can also have these steps repeated on a schedule, for every project that isn't archived. Nobody is there to answer then, so leave unclear matches unlinked and list them.
 
 ## Materials
 
 1. `update_industry_stock` with `countHangar` replaces the count with what is in their hangars. Ask which system if they have several.
 2. `get_industry_shopping_list` shows what is left to buy. `save_industry_shopping_list` copies it to a shopping list.
-3. For build or buy questions, read the project with `include: ["build_or_buy"]`, then change it with `update_industry_project`.
+3. For build or buy questions, read the project with `build_or_buy` in its `include` list, then change it with `update_industry_project`.
