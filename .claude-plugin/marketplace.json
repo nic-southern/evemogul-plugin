@@ -1,8 +1,8 @@
 {
   "name": "evemogul",
-  "description": "The EVE Mogul plugin",
+  "description": "EVE Mogul, an unofficial EVE Online tool",
   "owner": {
-    "name": "EVE Mogul"
+    "name": "nic-southern"
   },
   "plugins": [
     {

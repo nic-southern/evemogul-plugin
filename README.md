@@ -7,6 +7,10 @@ estimate build costs, plan industry projects, and keep your shopping lists.
 
 One set of skills serves every assistant.
 
+EVE Mogul is an unofficial tool made by [nic-southern](https://github.com/nic-southern).
+CCP Games, who make EVE Online, don't run or endorse it. "EVE" and "EVE Online"
+are CCP's trademarks.
+
 You need an EVE Mogul trial or paid plan. The industry planner needs a Mogul
 plan with industry access.
 
@@ -16,7 +20,7 @@ On claude.ai, in the desktop app, or in Cowork:
 
 1. Open **Customize**, then **Plugins**, then **Add**, then **Add marketplace**.
 2. Enter `https://github.com/nic-southern/evemogul-plugin` and install
-   **EVE Mogul**.
+   **EVE Mogul (Unofficial)**.
 3. On the plugin's **Connectors** tab, connect **evemogul**. Sign in to EVE Mogul
    and choose **Allow access**.
 

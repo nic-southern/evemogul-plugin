@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- The Claude listing is now called EVE Mogul (Unofficial), and says who makes it.
+
 ## 1.4.0
 
 - See each character's trade skills, order limit, broker fee and sales tax.
