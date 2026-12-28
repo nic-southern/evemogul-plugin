@@ -1,10 +1,10 @@
 {
   "name": "eve-mogul",
-  "displayName": "EVE Mogul",
-  "version": "1.4.0",
-  "description": "Ask about your EVE Online trading: profit, margins, undercut orders, unsold stock, net worth and industry, using your EVE Mogul account.",
+  "displayName": "EVE Mogul (Unofficial)",
+  "version": "1.4.1",
+  "description": "Unofficial EVE Online tool. Ask about your trading: profit, margins, undercut orders, unsold stock, net worth and industry, using your EVE Mogul account.",
   "author": {
-    "name": "EVE Mogul",
+    "name": "nic-southern",
     "url": "https://www.evemogul.com"
   },
   "homepage": "https://www.evemogul.com",
