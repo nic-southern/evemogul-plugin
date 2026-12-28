@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.2
+
+- Shorter README, and clearer wording in the industry projects skill.
+
 ## 1.4.1
 
 - The Claude listing is now called EVE Mogul (Unofficial), and says who makes it.
@@ -44,5 +48,5 @@
 
 ## 1.0.0
 
-- Connect Cursor and Grok to EVE Mogul over HTTP.
+- Connect Cursor and Grok to EVE Mogul.
 - Skills for market checks, manufacturing cost, and portfolio status.
