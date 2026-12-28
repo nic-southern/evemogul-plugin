@@ -39,6 +39,7 @@ Then run `/mcp` and sign in to **evemogul**.
 
 - "How did my trading go this month compared with last month?"
 - "Which of my sell orders are undercut, and what should I change them to?"
+- "Which character has free order slots, and who pays the lowest fees?"
 - "What stock have I had for over 60 days?"
 - "Profit by station for the last quarter"
 - "What is my best margin item with more than 1B in sales?"
@@ -52,8 +53,8 @@ Then run `/mcp` and sign in to **evemogul**.
 The plugin runs nothing on your computer. Your assistant sends the details of
 each question, such as dates and item names, to `www.evemogul.com`, and gets back
 data from the EVE Mogul account you signed in with. That can include characters,
-wallet balances, trades and profit, market orders, contracts, assets, and
-industry jobs. What comes back becomes part of your conversation, under your
+wallet balances, trades and profit, market orders, contracts, assets, skills,
+and industry jobs. What comes back becomes part of your conversation, under your
 assistant's own privacy terms.
 
 It can change your shopping lists and industry planner projects. It can't change
